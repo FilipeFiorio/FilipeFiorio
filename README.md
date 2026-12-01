@@ -44,7 +44,7 @@ Computer Science undergraduate focused on software development, systems programm
 | [**Game Boy Emulator**](https://github.com/FilipeFiorio/emulador-gameboy) | Game Boy (DMG-01) emulator with CPU, memory, PPU and display emulation. Capstone project (TCC). | C++, SDL2 |
 | [**Mr. Guzão**](https://github.com/FilipeFiorio/Mr.Guzao) | 2D platformer built from scratch in pure C: platform physics and collisions, HUD, enemies and levels. Cross-platform (Linux/Windows) with a playable WebAssembly build. | C, raylib, Emscripten |
 | [**SDSS**](https://github.com/FilipeFiorio/SDSS) | Super Data Structures Simulator: visual simulator for classic data structures (stack, queue, deque, list, BST, AVL and red-black trees). | Java, JSGE |
-| [**openVAR**](https://github.com/FilipeFiorio/openVAR) | One-line description of what openVAR does. | Add stack |
+| [**openVAR**](https://github.com/FilipeFiorio/openVAR) | One-line description of what openVAR does. | Python, openCV, YOLO |
 | [**Medieval Village**](https://github.com/gustavoMastelaro/Medieval-Village) | Explorable 3D medieval village built as a team project for a Computer Graphics course. | JavaScript, Three.js |
 
 
