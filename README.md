@@ -36,14 +36,6 @@ Estudante de Ciência da Computação no **IFSP**, com foco em desenvolvimento d
 
 ---
 
-## Projetos em destaque
-
-- **[SDSS](https://github.com/FilipeFiorio/SDSS)**
-- **[Mr.Guzao](https://github.com/FilipeFiorio/Mr.Guzao)**
-- **[openVAR](https://github.com/FilipeFiorio/openVAR)**
-
----
-
 ## Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/filipe-fiorio-472123302/)
