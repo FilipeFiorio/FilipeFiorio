@@ -7,7 +7,7 @@ Estudante de Ciência da Computação no **IFSP**, com foco em desenvolvimento d
 ## Sobre mim
 
 - Graduando em **Ciência da Computação**
-- Desenvolvendo meu TCC: um **emulador de Game Boy** em C++ com SDL2
+- Desenvolvendo meu TCC: um **emulador de Game Boy** em C++ com SDL3
 - Interesse em **programação de sistemas**, **arquitetura de computadores** e **computação gráfica**
 
 ---
